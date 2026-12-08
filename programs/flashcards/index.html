@@ -938,7 +938,7 @@ function Study({ session, settings, deckName, onTurn, onScore, onGo, onShuffle, 
         React.createElement("div", { className: "table" },
             React.createElement("button", { className: "side-arrow", onClick: () => onGo(session.at - 1), disabled: session.at === 0, "aria-label": "Previous card" }, "\u2039"),
             React.createElement("div", { className: "deck-space" },
-                React.createElement("div", { className: "flip" + (session.turned ? " turned" : ""), role: "button", tabIndex: 0, "aria-label": "Flip the card", onClick: onTurn, onKeyDown: (e) => { if (e.key === " " || e.key === "Enter") {
+                React.createElement("div", { key: session.at + ":" + card.id, className: "flip" + (session.turned ? " turned" : ""), role: "button", tabIndex: 0, "aria-label": "Flip the card", onClick: onTurn, onKeyDown: (e) => { if (e.key === " " || e.key === "Enter") {
                         e.preventDefault();
                         e.stopPropagation();
                         onTurn();

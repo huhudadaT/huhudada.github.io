@@ -474,7 +474,7 @@ function Study({ session, settings, deckName, onTurn, onScore, onGo, onShuffle, 
                 <button className="side-arrow" onClick={() => onGo(session.at - 1)} disabled={session.at === 0} aria-label="Previous card">‹</button>
 
                 <div className="deck-space">
-                    <div className={"flip" + (session.turned ? " turned" : "")}
+                    <div key={session.at + ":" + card.id} className={"flip" + (session.turned ? " turned" : "")}
                         role="button" tabIndex={0} aria-label="Flip the card"
                         onClick={onTurn}
                         onKeyDown={(e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); e.stopPropagation(); onTurn(); } }}>

@@ -1,6 +1,9 @@
 CHANGELOG - huhudada.com
 Newest first. Format: see CHANGELOG_GUIDE.md
 
+2026-12-08
+  - [programs/flashcards] Fixed the next-card flip-back briefly showing the next card's answer.
+
 2026-09-10
   - [programs/PDF_editor] Added PDF_editor
   - [programs/longhand] Added longhand, a tool used to convert handwrite page to digital page
